@@ -1,0 +1,29 @@
+{
+  "label": "Extra check: time shift",
+  "arrival_date_year_removed": true,
+  "model_settings": {
+    "n_estimators": 50,
+    "class_weight": "balanced_subsample",
+    "min_samples_leaf": 2,
+    "random_state": 42
+  },
+  "time_split": {
+    "train_years": [
+      2015,
+      2016
+    ],
+    "test_year": 2017,
+    "train_rows": 78590,
+    "test_rows": 40620,
+    "f1": 0.6836645872624402
+  },
+  "random_split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_rows": 95368,
+    "test_rows": 23842,
+    "f1": 0.83160250157783
+  },
+  "f1_difference_time_minus_random": -0.14793791431538983,
+  "note": "Both checks use the same smaller random forest settings. Preprocessing is fit on each training split only."
+}

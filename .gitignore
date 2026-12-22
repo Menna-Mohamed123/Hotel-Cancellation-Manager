@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/best_model.pkl
+models/random_forest.pkl

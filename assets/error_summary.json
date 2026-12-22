@@ -1,0 +1,28 @@
+{
+  "by_lead_time": [
+    {
+      "lead_time_bucket": "0\u201330 days",
+      "actual_cancellations": 1397,
+      "false_negatives": 625,
+      "false_negative_rate": 0.44738725841088045
+    },
+    {
+      "lead_time_bucket": "31\u201390 days",
+      "actual_cancellations": 2254,
+      "false_negatives": 447,
+      "false_negative_rate": 0.19831410825199644
+    },
+    {
+      "lead_time_bucket": "91\u2013180 days",
+      "actual_cancellations": 2350,
+      "false_negatives": 311,
+      "false_negative_rate": 0.13234042553191488
+    },
+    {
+      "lead_time_bucket": "180+ days",
+      "actual_cancellations": 2839,
+      "false_negatives": 157,
+      "false_negative_rate": 0.055301162381120116
+    }
+  ]
+}
