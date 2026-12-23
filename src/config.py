@@ -3,7 +3,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "cleaned_data.csv"
-TEAM = ["Name 1", "Name 2", "Name 3", "Name 4", "Name 5"]
+TEAM = ["Menna", "Maha", "Leqaa", "Habiba", "Seham"]
 
 # Temporary values for model inputs that are not collected by the form.
 DEFAULT_DAY_OF_MONTH = 15
